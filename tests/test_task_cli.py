@@ -60,7 +60,8 @@ def _json(result):
 
 
 def test_task_cli_exposes_login_and_draft_platform_surfaces():
-    assert set(main.commands) == {"platforms", "profiles", "zhihu", "xhs", "csdn"}
+    assert set(main.commands) == {"platforms", "profiles", "zhihu", "xhs", "csdn", "bilibili"}
+    assert set(main.commands["bilibili"].commands) == {"prepare", "check", "extension"}
     assert main.commands["platforms"].hidden is False
     assert main.commands["profiles"].hidden is False
 
@@ -207,6 +208,10 @@ def test_platforms_lists_supported_login_platforms():
                 "status_command": "chatpost csdn status PROFILE",
                 "logout_command": "chatpost csdn logout PROFILE",
                 "draft_command": "chatpost csdn draft PROFILE SOURCE",
+            },
+            {
+                "name": "bilibili",
+                "prepare_command": "chatpost bilibili prepare SOURCE --out DIRECTORY",
             }
         ],
     }

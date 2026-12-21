@@ -31,6 +31,9 @@ jobs:
           chatpost --version
           chatpost --tree
           chatpost --tree-brief
+      - name: Check optional Chrome helper offline
+        if: matrix.python-version == '3.12'
+        run: node --test tests/extension/*.mjs
       - run: python -m build
       - run: python -m twine check dist/*
       - name: Verify built wheel CLI contract
@@ -42,5 +45,7 @@ jobs:
             "$RUNNER_TEMP/chatpost-wheel/bin/chatpost" --version
             "$RUNNER_TEMP/chatpost-wheel/bin/chatpost" --tree
             "$RUNNER_TEMP/chatpost-wheel/bin/chatpost" --tree-brief
+            "$RUNNER_TEMP/chatpost-wheel/bin/chatpost" bilibili extension "$RUNNER_TEMP/bili-helper" -I
+            test -s "$RUNNER_TEMP/bili-helper/manifest.json"
           )
       - run: mkdocs build --strict

@@ -18,6 +18,10 @@ chatpost
 ├── --version  # Show the version and exit.
 ├── --tree  # Print the registered CLI tree and exit.
 ├── --tree-brief  # Print the registered CLI tree without parameter signatures and exit.
+├── bilibili  # Prepare local video bundles for the Bilibili creator page.
+│   ├── check <BUNDLES...> [--output OUTPUT] [--no-interactive]  # Validate file lists, metadata and media digests.
+│   ├── extension <DIRECTORY> [--output OUTPUT] [--no-interactive]  # Export the optional Chrome helper. Does not install or enable it.
+│   └── prepare <SOURCES...> [--out OUT] [--dry-run] [--output OUTPUT] [--no-interactive]  # Package one or more JSON specifications. Never uploads or publishes.
 ├── csdn  # CSDN browser login and Wechatsync draft capabilities.
 │   ├── draft <PROFILE> <SOURCE> [--registry REGISTRY] [--dry-run] [--receipt RECEIPT] [--output OUTPUT] [--no-interactive]  # Dry-run or create one CSDN draft through Wechatsync; never final-publish.
 │   ├── login <PROFILE> [--registry REGISTRY] [--timeout TIMEOUT] [--qrcode QRCODE-PATH] [--output OUTPUT] [--no-interactive]  # Open/check a pure browser login session and emit a page-owned handoff.
@@ -49,6 +53,10 @@ chatpost
 ├── --version  # Show the version and exit.
 ├── --tree  # Print the registered CLI tree and exit.
 ├── --tree-brief  # Print the registered CLI tree without parameter signatures and exit.
+├── bilibili  # Prepare local video bundles for the Bilibili creator page.
+│   ├── check  # Validate file lists, metadata and media digests.
+│   ├── extension  # Export the optional Chrome helper. Does not install or enable it.
+│   └── prepare  # Package one or more JSON specifications. Never uploads or publishes.
 ├── csdn  # CSDN browser login and Wechatsync draft capabilities.
 │   ├── draft  # Dry-run or create one CSDN draft through Wechatsync; never final-publish.
 │   ├── login  # Open/check a pure browser login session and emit a page-owned handoff.

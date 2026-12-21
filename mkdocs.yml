@@ -74,6 +74,7 @@ nav:
       - 总体架构: architecture.md
       - 配置、环境与状态: configuration.md
       - Browser Runner 与账号隔离: browser-runners.md
+  - B 站视频投稿准备: bilibili.md
   - 命令与接口:
       - CLI 树: cli-tree.md
       - 能力地图: capability-map.md
