@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "ChatPost · B 站视频草稿助手",
+  "version": "1.0.0",
+  "description": "在创作中心新投稿页核对本地投稿包，按需上传视频、填写空白栏。不保存、不发布。",
+  "permissions": ["activeTab", "scripting"],
+  "action": { "default_title": "打开 ChatPost 草稿助手" },
+  "background": { "service_worker": "worker.js" }
+}

@@ -1,5 +1,7 @@
 # Capability Map
 
+[Bilibili video handoff](bilibili.md) packages videos, covers and text in batches. Use the optional Chrome helper on new submissions. Review and save in the creator UI.
+
 This page separates the real current `ChatPost 0.1.x` user entrypoints, the pure browser boundary for `login/status/logout`, the Wechatsync draft boundary, and capabilities that remain follow-up work.
 
 ## Implemented

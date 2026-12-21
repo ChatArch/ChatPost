@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.4 - 2026-12-22
+
+- Allow ChatBrowser 0.2.x alongside the existing 0.1.5 profiles.
+
+- Prepare and verify local Bilibili video bundles in batches. Export an optional Chrome assistant for new creator submissions. The assistant never saves drafts or publishes.
+
 ## 0.1.3 - 2026-08-22
 
 ### Added

@@ -1,5 +1,7 @@
 # ChatPost 文档
 
+[B 站视频投稿准备](bilibili.md) 支持批量整理视频、封面和稿件信息。可选 Chrome 助手只辅助新视频表单，存稿和发布由你在站内完成。
+
 ChatPost 当前用户可见重点是 **纯浏览器登录基础层 + 独立 Wechatsync 草稿入口**：发现平台、发现 Profile、检查知乎/小红书/CSDN 网页登录态、登录 handoff、登出/清理，并通过 Wechatsync 创建知乎或 CSDN 草稿。小红书当前只提供二维码图片登录 handoff，不提供草稿/发布命令。
 
 | 场景 | 文档 |

@@ -14,6 +14,7 @@ import click
 from chatstyle import add_tree_option
 
 from chatpost import __version__
+from chatpost.bilibili import bilibili
 from chatpost.accounts import Account, AccountRegistryError, load_accounts, resolve_account
 from chatpost.qr import generate_qr_code_image
 from chatpost.csdn import (
@@ -52,7 +53,7 @@ def _emit(payload: dict[str, Any], output: str) -> None:
     if payload.get("platforms"):
         for platform in payload["platforms"]:
             click.echo(f"platform: {platform.get('name')}")
-            for key in ("profiles_command", "login_command", "status_command", "logout_command", "draft_command"):
+            for key in ("profiles_command", "login_command", "status_command", "logout_command", "draft_command", "prepare_command"):
                 if platform.get(key):
                     click.echo(f"{key}: {platform[key]}")
     if payload.get("profiles"):
@@ -193,6 +194,10 @@ def _platforms_payload() -> dict[str, Any]:
                 "logout_command": "chatpost csdn logout PROFILE",
                 "draft_command": "chatpost csdn draft PROFILE SOURCE",
             },
+            {
+                "name": "bilibili",
+                "prepare_command": "chatpost bilibili prepare SOURCE --out DIRECTORY",
+            },
         ],
     }
 
@@ -318,6 +323,9 @@ def _with_target(account, payload: dict[str, Any]) -> dict[str, Any]:
 @add_tree_option(renderer_options={"root_name": "chatpost"})
 def main() -> None:
     """Browser-level platform login and draft manager."""
+
+
+main.add_command(bilibili)
 
 
 @main.command("platforms")

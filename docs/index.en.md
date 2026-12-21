@@ -1,5 +1,7 @@
 # ChatPost Documentation
 
+[Bilibili video handoff](bilibili.md) packages videos, covers and text in batches. Use the optional Chrome helper on new submissions. Review and save in the creator UI.
+
 ChatPost's current user-visible focus is the **pure browser login foundation plus separate Wechatsync draft entrypoints**: discover platforms, discover Profiles, check Zhihu/XHS/CSDN web login state, open a login handoff, log out / clear state, and create Zhihu or CSDN drafts through Wechatsync. XHS currently provides QR-image login handoff only, with no draft/publish command.
 
 | Scenario | Document |
